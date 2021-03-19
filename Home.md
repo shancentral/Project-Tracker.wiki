@@ -1,1 +1,1 @@
-**Project Documents Repository** is a web based software which allows to keep track of different Projects of different Customers. You can add any number of custom fields like Git repo URL, Project manager etc. It also allows you to upload any number of documents to a Project.
+**Project Documents Repository** is a web based software to keep track of different Customers & Projects with the ability to add Custom fields & Document uploads.
