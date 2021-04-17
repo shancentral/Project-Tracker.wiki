@@ -1,1 +1,1 @@
-Documents Repository is open-sourced software licensed under the [MIT license](https://github.com/shancentral/Project-Documents-Repository/blob/master/LICENSE).
+**Project Tracker** is an open-sourced software licensed under the [MIT license](https://github.com/shancentral/Project-Documents-Repository/blob/master/LICENSE).
