@@ -1,1 +1,1 @@
-**Documents Repository** is a web based software to keep track of different Customers & Projects with the ability to add Custom fields & Document uploads.
+**Project Tracker** is a web based software to keep track of different Customers & Projects with the ability to add Custom fields & Document uploads.
