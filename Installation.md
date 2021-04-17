@@ -6,7 +6,7 @@
 4. make a copy of .env.example (in root folder) &amp; rename it to .env
 5. Create a new MySql database
 6. Configure your database credentials in .env file
-  * DB\_DATABASE=project\_documents\_repository
+  * DB\_DATABASE=documents\_repository
   * DB\_USERNAME=root
   * DB\_PASSWORD=
 
